@@ -24,19 +24,19 @@ export class About {
       title: 'Front-end',
       icon: 'code',
       skills: [
-        { name: 'TypeScript / Angular', level: '90%' },
-        { name: 'JavaScript / Vue.js', level: '60%' },
-        { name: 'CSS / SASS', level: '95%' },
-        { name: 'HTML', level: '95%' },
+        { name: 'Angular', level: '90%' },
+        { name: 'React', level: '90%' },
+        { name: 'TypeScript', level: '95%' },
+        { name: 'JavaScript', level: '60%' },
       ]
     },
     {
       title: 'Back-end',
       icon: 'database',
       skills: [
-        { name: 'PHP / Symfony', level: '90%' },
+        { name: 'PHP / Symfony / Laravel', level: '90%' },
         { name: 'Java / Spring Boot', level: '80%' },
-        { name: 'Laravel', level: '70%' },
+        { name: 'Python / FastAPI', level: '70%' },
         { name: 'Node.js / NestJS', level: '60%' },
       ]
     },
@@ -45,6 +45,7 @@ export class About {
       icon: 'cloud',
       skills: [
         { name: 'MySQL', level: '90%' },
+        { name: 'MariaDB', level: '90%' },
         { name: 'PostgreSQL', level: '90%' },
         { name: 'MongoDB', level: '70%' },
         // { name: 'ElasticSearch', level: '70%' },
