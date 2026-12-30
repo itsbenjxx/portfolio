@@ -49,7 +49,7 @@ export class Projets {
       size: 'medium',
     },
     {
-      title: 'ERP interne sur-mesure',
+      title: 'ERP/CRM sur-mesure',
       description: 'Plateforme web de gestion centralisée multi-entités permettant l\'administration du portefeuille client, le suivi de la facturation et du cycle de vente, la gestion comptable, ainsi que le pilotage des campagnes de communication..',
       tags: ['Symfony', 'CRM', 'Architecture Multi-entités', 'Angular'],
       linkText: 'Projet interne (Accès restreint)',
